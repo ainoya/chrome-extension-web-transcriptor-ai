@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.26](https://github.com/ainoya/chrome-extension-web-transcriptor-ai/compare/v0.0.25...v0.0.26) - 2027-01-02
+
+- chore(deps): fix security vulnerabilities (2026-12-26) by @ainoya in https://github.com/ainoya/chrome-extension-web-transcriptor-ai/pull/597
+- chore(deps): override tar to 8.x to fix security vulnerabilities by @ainoya in https://github.com/ainoya/chrome-extension-web-transcriptor-ai/pull/593
+- chore(deps): fix security vulnerabilities (2027-01-02) by @ainoya in https://github.com/ainoya/chrome-extension-web-transcriptor-ai/pull/600
+
 ## [v0.0.25](https://github.com/ainoya/chrome-extension-web-transcriptor-ai/compare/v0.0.24...v0.0.25) - 2026-12-19
 
 - chore(deps): update dependency vite to v7.3.8 [security] by @renovate[bot] in https://github.com/ainoya/chrome-extension-web-transcriptor-ai/pull/594
